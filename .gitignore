@@ -1,0 +1,18 @@
+# Xilinx ISE 生成物
+isim/
+xst/
+_xmsgs/
+*.ngc
+*.ngr
+*.syr
+*.lso
+*.prj
+*.stx
+*.xst
+*.wdb
+*.exe
+*.log
+*.xmsgs
+*.cmd_log
+*_summary.html
+webtalk*.xml
